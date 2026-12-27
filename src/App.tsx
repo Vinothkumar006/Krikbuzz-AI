@@ -128,8 +128,8 @@ type AskMatchMessage = {
   time: string;
 };
 
-const API_URL = "http://localhost:5000/api/match";
-const BACKEND_URL = "http://localhost:5000";
+const API_URL = "https://krikbuzz-ai-qcwm.onrender.com/api/match";
+const BACKEND_URL = "https://krikbuzz-ai-qcwm.onrender.com";
 
 function formatOver(value?: string) {
   if (!value) return "--";

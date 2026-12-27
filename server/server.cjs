@@ -5,7 +5,7 @@ const dotenv = require("dotenv");
 const http = require("http");
 const { Server } = require("socket.io");
 
-dotenv.config();
+dotenv.config({ path: "server/.env" });
 
 const app = express();
 const server = http.createServer(app);
